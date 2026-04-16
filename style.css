@@ -1,0 +1,72 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+h1{
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    background-color: rgb(3, 190, 181);
+    text-align: center;
+    color: rgb(255, 255, 255);
+}
+.c{
+    height: 70vh;
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    margin: 20px;
+}
+.box{
+    height: 17vmin;
+    width: 18vmin;
+    border-radius: 1rem;
+    border: none;
+    box-shadow: 0 0 1rem rgba(0, 0, 0, 0.3);
+    font-size: 8vmin;
+    color: rgb(155, 5, 5);
+    
+}
+.game{
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+}
+.A{
+    height: 20px;
+    width: 50px;
+    color: white;
+    background-color: rgb(0, 0, 0);
+    border-radius: 5px;
+    border: 1px solid black;
+    box-shadow: 0 0 1rem rgba(0, 0, 0, 0.3);
+}
+.B{
+    height: 20px;
+    width: 50px;
+    color: white;
+    background-color: rgb(0, 0, 0);
+    border-radius: 5px;
+    border: 1px solid black;
+    box-shadow: 0 0 1rem rgba(0, 0, 0, 0.3);
+}
+.msg{
+    color: rgb(223, 219, 171);
+    font-size: 30px;
+}
+.maga{
+    height: 100vmin;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 2rem;
+}
+.hide{
+    display: none;
+}
